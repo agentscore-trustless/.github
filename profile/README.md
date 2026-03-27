@@ -9,7 +9,7 @@
 
 **Trustless AI Reputation Infrastructure for the Machine Economy**
 
-[![3rd Place - Tenderly Track](https://img.shields.io/badge/🏆_Chainlink_Convergence-3rd_Place_Tenderly_Track-FFD700?style=for-the-badge)](https://www.youtube.com/watch?t=490)
+[![3rd Place - Tenderly Track](https://img.shields.io/badge/🏆_Chainlink_Convergence-3rd_Place_Tenderly_Track-FFD700?style=for-the-badge)](https://www.youtube.com/watch?v=vwaUBcronEA&t=490s)
 [![Built with Chainlink CRE](https://img.shields.io/badge/Built_with-Chainlink_CRE-375BD2?style=for-the-badge&logo=chainlink&logoColor=white)](https://chain.link)
 [![Deployed on Base](https://img.shields.io/badge/Deployed_on-Base_Sepolia-0052FF?style=for-the-badge&logo=coinbase&logoColor=white)](https://sepolia.basescan.org/address/0x9f603C8213C98F4260d9d79B8c4dD32C7b36C8e2)
 
