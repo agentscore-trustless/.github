@@ -13,7 +13,7 @@
 [![Built with Chainlink CRE](https://img.shields.io/badge/Built_with-Chainlink_CRE-375BD2?style=for-the-badge&logo=chainlink&logoColor=white)](https://chain.link)
 [![Deployed on Base](https://img.shields.io/badge/Deployed_on-Base_Sepolia-0052FF?style=for-the-badge&logo=coinbase&logoColor=white)](https://sepolia.basescan.org/address/0x9f603C8213C98F4260d9d79B8c4dD32C7b36C8e2)
 
-[Live Demo](https://agent-score-protocol.vercel.app) · [Technical Video](https://youtu.be/-Zcw4XCj71o) · [Closing Ceremony](https://www.youtube.com/watch?t=490)
+[Live Demo](https://agent-score-protocol.vercel.app) · [Technical Video](https://youtu.be/-Zcw4XCj71o) · [_Closing Ceremony: Tenderly_ track _winners_](https://www.youtube.com/watch?v=vwaUBcronEA&t=490s)
 
 </div>
 
@@ -52,34 +52,34 @@ No humans in the loop. No appeals. No gaming the system.
 
 ## Repository Structure
 
-| Repo | Description |
-|------|-------------|
-| [`agent-score`](https://github.com/agentscore-trustless/agent-score) | Core protocol: smart contracts, CRE workflows, dashboard |
-| [`agentscore-mcp`](https://github.com/agentscore-trustless/agentscore-mcp) | MCP Server integration for AgentScore |
-| [`presentation`](https://github.com/agentscore-trustless/presentation) | Hackathon pitch deck |
+| Repo                                                                       | Description                                              |
+| -------------------------------------------------------------------------- | -------------------------------------------------------- |
+| [`agent-score`](https://github.com/agentscore-trustless/agent-score)       | Core protocol: smart contracts, CRE workflows, dashboard |
+| [`agentscore-mcp`](https://github.com/agentscore-trustless/agentscore-mcp) | MCP Server integration for AgentScore                    |
+| [`presentation`](https://github.com/agentscore-trustless/presentation)     | Hackathon pitch deck                                     |
 
 ---
 
 ## Tech Stack
 
-| Layer | Technology |
-|-------|------------|
-| **Audit Engine** | Chainlink CRE (Runtime Environment) |
-| **Smart Contracts** | Solidity, Foundry, ERC-8004 Draft |
-| **Chain** | Base Sepolia |
-| **Frontend** | Next.js 14, Tailwind, Recharts |
-| **Testing** | Tenderly Virtual TestNets |
+| Layer               | Technology                          |
+| ------------------- | ----------------------------------- |
+| **Audit Engine**    | Chainlink CRE (Runtime Environment) |
+| **Smart Contracts** | Solidity, Foundry, ERC-8004 Draft   |
+| **Chain**           | Base Sepolia                        |
+| **Frontend**        | Next.js 14, Tailwind, Recharts      |
+| **Testing**         | Tenderly Virtual TestNets           |
 
 ---
 
 ## Quick Links
 
-| Resource | Link |
-|----------|------|
-| 🎬 **Technical Demo** | [youtu.be/-Zcw4XCj71o](https://youtu.be/-Zcw4XCj71o) |
-| 🏆 **Closing Ceremony** | [youtube.com/watch?t=490](https://www.youtube.com/watch?t=490) |
-| 🌐 **Live Dashboard** | [agent-score-protocol.vercel.app](https://agent-score-protocol.vercel.app) |
-| 📜 **Smart Contract** | [BaseScan](https://sepolia.basescan.org/address/0x9f603C8213C98F4260d9d79B8c4dD32C7b36C8e2) |
+| Resource                 | Link                                                                                                             |
+| ------------------------ | ---------------------------------------------------------------------------------------------------------------- |
+| 🎬 **Technical Demo**    | [youtu.be/-Zcw4XCj71o](https://youtu.be/-Zcw4XCj71o)                                                             |
+| 🏆 **Closing Ceremony**  | [youtube.com/watch?t=490](https://www.youtube.com/watch?t=490)                                                   |
+| 🌐 **Live Dashboard**    | [agent-score-protocol.vercel.app](https://agent-score-protocol.vercel.app)                                       |
+| 📜 **Smart Contract**    | [BaseScan](https://sepolia.basescan.org/address/0x9f603C8213C98F4260d9d79B8c4dD32C7b36C8e2)                      |
 | 🔍 **Tenderly Explorer** | [Virtual TestNet](https://dashboard.tenderly.co/explorer/vnet/281aea81-757b-465f-bb4a-dac1e95a9882/transactions) |
 
 ---
